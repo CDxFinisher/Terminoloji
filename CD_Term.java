@@ -1,4 +1,4 @@
-package com.example.otelrezervasyon;
+package com.example.sizinpaketadiniz;
 
 
 import java.util.Scanner;
